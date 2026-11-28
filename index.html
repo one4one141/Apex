@@ -11,6 +11,25 @@
 <style>
 body{margin:0;background:#0a0a0a;font-family:'Barlow',system-ui,sans-serif;color:#f4f4f4}
 a{color:#ff4d8d}a:hover{color:#ffffff}
+.hdr{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:14px 5%;background:#050505;border-bottom:3px solid #e8095e}
+.hdr-logo{display:block;line-height:0}.hdr-logo img{height:64px;width:auto;display:block}
+.hdr-nav{display:flex;align-items:center;gap:8px 28px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:0.06em;text-transform:uppercase}
+.hdr-nav a{color:#f4f4f4;text-decoration:none;padding:12px 0}
+.hdr-call{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;background:#d0044f;color:#ffffff;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none}
+.hdr-call:hover{color:#ffffff}
+.call-short{display:none}
+.hero-grid{opacity:0.22}
+.hero-badge{left:-12px}
+@media (max-width:760px){
+.hdr{padding:10px 5%}
+.hdr-logo img{height:48px}
+.hdr-call{min-height:44px;padding:0 18px;font-size:19px}
+.call-full{display:none}.call-short{display:inline}
+.hdr-nav{order:3;width:100%;justify-content:space-between;gap:0;font-size:17px;letter-spacing:0.04em;border-top:1px solid #2a2a2a}
+.hdr-nav a{padding:12px 0}
+.hero-grid{opacity:0.1}
+.hero-badge{left:0}
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}</style>
 </head>
@@ -18,20 +37,20 @@ html{scroll-behavior:smooth}</style>
 <div style="width:100%;background:#0a0a0a;color:#f4f4f4;font-family:'Barlow',system-ui,sans-serif;overflow:hidden">
 
 <!-- HEADER -->
-<header style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding:16px 5%;background:#050505;border-bottom:3px solid #e8095e">
-<a href="#top" style="display:block;line-height:0"><img src="images/logo.png" alt="Apex Access Scaffolding" style="height:64px;width:auto;display:block"></a>
-<nav style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:0.06em;text-transform:uppercase">
-<a href="#services" style="color:#f4f4f4;text-decoration:none;padding:12px 0">Services</a>
-<a href="#why" style="color:#f4f4f4;text-decoration:none;padding:12px 0">Why Apex</a>
-<a href="#work" style="color:#f4f4f4;text-decoration:none;padding:12px 0">Our Work</a>
-<a href="#areas" style="color:#f4f4f4;text-decoration:none;padding:12px 0">Areas</a>
-<a href="tel:07532398433" style="display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:#d0044f;color:#ffffff;text-decoration:none;letter-spacing:0.06em">Call 07532 398433</a>
+<header class="hdr">
+<a href="#top" class="hdr-logo"><img src="images/logo.png" alt="Apex Access Scaffolding"></a>
+<nav class="hdr-nav" aria-label="Main">
+<a href="#services">Services</a>
+<a href="#why">Why Apex</a>
+<a href="#work">Our Work</a>
+<a href="#areas">Areas</a>
 </nav>
+<a href="tel:07532398433" class="hdr-call"><span class="call-full">Call 07532 398433</span><span class="call-short">Call now</span></a>
 </header>
 
 <!-- HERO -->
 <section id="top" style="position:relative;background:#0a0a0a;padding:72px 5% 88px;overflow:hidden">
-<svg aria-hidden="true" viewBox="0 0 600 700" preserveAspectRatio="xMaxYMid slice" style="position:absolute;right:0;top:0;height:100%;width:55%;opacity:0.22">
+<svg aria-hidden="true" viewBox="0 0 600 700" class="hero-grid" preserveAspectRatio="xMaxYMid slice" style="position:absolute;right:0;top:0;height:100%;width:55%">
 <g stroke="#e8095e" stroke-width="3" fill="none">
 <line x1="60" y1="0" x2="60" y2="700"></line><line x1="200" y1="0" x2="200" y2="700"></line><line x1="340" y1="0" x2="340" y2="700"></line><line x1="480" y1="0" x2="480" y2="700"></line><line x1="600" y1="0" x2="600" y2="700"></line>
 <line x1="0" y1="80" x2="600" y2="80"></line><line x1="0" y1="200" x2="600" y2="200"></line><line x1="0" y1="320" x2="600" y2="320"></line><line x1="0" y1="440" x2="600" y2="440"></line><line x1="0" y1="560" x2="600" y2="560"></line><line x1="0" y1="680" x2="600" y2="680"></line>
@@ -50,7 +69,7 @@ html{scroll-behavior:smooth}</style>
 </div>
 <div style="flex:1 1 360px;min-width:0;position:relative">
 <img src="images/job-builder.jpg" alt="Domestic scaffold built by Apex Access Scaffolding against a white cottage" style="display:block;width:100%;height:auto;max-height:640px;object-fit:cover;border-bottom:8px solid #e8095e">
-<div style="position:absolute;left:-12px;bottom:32px;background:#e8095e;color:#0a0a0a;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;line-height:1.1;letter-spacing:0.04em;text-transform:uppercase;padding:14px 20px">Built on safety.<br>Focused on quality.</div>
+<div class="hero-badge" style="position:absolute;bottom:32px;background:#e8095e;color:#0a0a0a;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;line-height:1.1;letter-spacing:0.04em;text-transform:uppercase;padding:14px 20px">Built on safety.<br>Focused on quality.</div>
 </div>
 </div>
 </section>
