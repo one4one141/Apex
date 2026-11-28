@@ -19,6 +19,21 @@ a{color:#ff4d8d}a:hover{color:#ffffff}
 .hdr-call:hover{color:#ffffff}
 .call-short{display:none}
 .hero-grid{opacity:0.22}
+.masonry{column-width:280px;column-gap:16px}
+.masonry a{display:block;break-inside:avoid;margin:0 0 16px;line-height:0;background:#141414;border-bottom:4px solid #e8095e}
+.masonry img{display:block;width:100%;height:auto}
+.masonry a:hover img{opacity:0.88}
+.masonry a{cursor:zoom-in}
+.lb{display:none;position:fixed;top:0;right:0;bottom:0;left:0;z-index:1000;background:rgba(5,5,5,0.95);align-items:center;justify-content:center;padding:64px 12px}
+.lb:target{display:flex}
+.lb img{position:relative;z-index:1;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-bottom:4px solid #e8095e}
+.lb-bg{position:absolute;top:0;right:0;bottom:0;left:0;z-index:0;cursor:zoom-out}
+.lb-btn{position:absolute;z-index:2;display:flex;align-items:center;justify-content:center;width:52px;height:52px;background:#d0044f;color:#ffffff;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:38px;line-height:1;text-decoration:none}
+.lb-btn:hover{background:#ffffff;color:#0a0a0a}
+.lb-close{top:8px;right:8px}
+.lb-prev{left:8px;top:50%;margin-top:-26px}
+.lb-next{right:8px;top:50%;margin-top:-26px}
+html:has(.lb:target){overflow:hidden}
 .hero-badge{left:-12px}
 @media (max-width:760px){
 .hdr{padding:10px 5%}
@@ -31,7 +46,7 @@ a{color:#ff4d8d}a:hover{color:#ffffff}
 .hero-badge{left:0}
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}</style>
+html{scroll-behavior:auto}</style>
 </head>
 <body>
 <div style="width:100%;background:#0a0a0a;color:#f4f4f4;font-family:'Barlow',system-ui,sans-serif;overflow:hidden">
@@ -160,25 +175,48 @@ html{scroll-behavior:smooth}</style>
 <!-- OUR WORK -->
 <section id="work" style="padding:96px 5%;background:#0a0a0a">
 <div style="max-width:1280px;margin:0 auto">
-<div style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:0.14em;text-transform:uppercase;color:#ff4d8d">Recent work</div>
+<div style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:0.14em;text-transform:uppercase;color:#ff4d8d">Recent projects</div>
 <h2 style="margin:8px 0 0;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(40px,6vw,76px);line-height:1;text-transform:uppercase">Another job <span style="color:#e8095e">completed</span></h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:48px">
-<figure style="margin:0;background:#141414">
-<img src="images/job-house.jpg" alt="Scaffold around a pitched-roof house with an Apex sign" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover">
-<figcaption style="padding:18px 20px;border-top:4px solid #e8095e;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:22px;letter-spacing:0.04em;text-transform:uppercase">Domestic roof access</figcaption>
-</figure>
-<figure style="margin:0;background:#141414">
-<img src="images/job-builder.jpg" alt="Scaffold on a white cottage for a local builder" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover">
-<figcaption style="padding:18px 20px;border-top:4px solid #e8095e;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:22px;letter-spacing:0.04em;text-transform:uppercase">For a local builder</figcaption>
-</figure>
-<figure style="margin:0;background:#141414">
-<img src="images/job-marhamchurch.jpg" alt="Scaffold on a house in Marhamchurch with the Apex van parked outside" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover">
-<figcaption style="padding:18px 20px;border-top:4px solid #e8095e;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:22px;letter-spacing:0.04em;text-transform:uppercase">Marhamchurch</figcaption>
-</figure>
+<p style="margin:20px 0 0;max-width:680px;font-size:19px;line-height:1.6;color:#d6d6d6">A selection of recent work across Cornwall and Devon. Tap any photo to see it full size.</p>
+<h3 style="margin:56px 0 20px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:34px;letter-spacing:0.03em;text-transform:uppercase;color:#ffffff;border-left:6px solid #e8095e;padding-left:14px">Domestic &amp; roofing access</h3>
+<div class="masonry">
+<a id="t-1" href="#photo-1" aria-label="View photo 1 larger"><img src="images/work-08.jpg" alt="Front of a house with full scaffold and an Apex sign" loading="lazy"></a>
+<a id="t-2" href="#photo-2" aria-label="View photo 2 larger"><img src="images/work-01.jpg" alt="Sheeted scaffold wrapped around the corner of a house during roof works" loading="lazy"></a>
+<a id="t-3" href="#photo-3" aria-label="View photo 3 larger"><img src="images/work-06.jpg" alt="Scaffold across the front of a white cottage with a blue door" loading="lazy"></a>
+<a id="t-4" href="#photo-4" aria-label="View photo 4 larger"><img src="images/work-05.jpg" alt="Side access scaffold with ladder and boards beside a house" loading="lazy"></a>
+<a id="t-5" href="#photo-5" aria-label="View photo 5 larger"><img src="images/work-09.jpg" alt="Scaffold with corrugated roof cover sheets being fitted over a house" loading="lazy"></a>
+<a id="t-6" href="#photo-6" aria-label="View photo 6 larger"><img src="images/work-03.jpg" alt="Front of a house with full scaffold, sheeting and an Apex sign" loading="lazy"></a>
+<a id="t-7" href="#photo-7" aria-label="View photo 7 larger"><img src="images/work-07.jpg" alt="Distant view of a house wrapped in scaffold and roof sheeting" loading="lazy"></a>
+<a id="t-8" href="#photo-8" aria-label="View photo 8 larger"><img src="images/work-10.jpg" alt="Red-brick house with scaffold and an Apex sign above the roofline" loading="lazy"></a>
+<a id="t-9" href="#photo-9" aria-label="View photo 9 larger"><img src="images/work-02.jpg" alt="Rear of a house with sheeted scaffold across several lifts" loading="lazy"></a>
+<a id="t-10" href="#photo-10" aria-label="View photo 10 larger"><img src="images/work-04.jpg" alt="Rear extension with sheeted scaffold rising above bi-fold doors" loading="lazy"></a>
 </div>
-<p style="margin:28px 0 0;font-size:18px;color:#d6d6d6">More completed jobs on our <a href="https://www.facebook.com/profile.php?id=61580853186895" style="color:#ff4d8d;font-weight:600">Facebook page</a> and <a href="https://www.instagram.com/apexaccessscaffolding" style="color:#ff4d8d;font-weight:600">Instagram</a>.</p>
+<h3 style="margin:56px 0 20px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:34px;letter-spacing:0.03em;text-transform:uppercase;color:#ffffff;border-left:6px solid #e8095e;padding-left:14px">Large structures</h3>
+<div class="masonry">
+<a id="t-11" href="#photo-11" aria-label="View photo 11 larger"><img src="images/work-11.jpg" alt="Pink and green slide lanes with scaffold stairs and handrails" loading="lazy"></a>
+<a id="t-12" href="#photo-12" aria-label="View photo 12 larger"><img src="images/work-13.jpg" alt="Scaffold frame going up on open grass" loading="lazy"></a>
+<a id="t-13" href="#photo-13" aria-label="View photo 13 larger"><img src="images/work-14.jpg" alt="Decked scaffold platform with a member of the team standing in front" loading="lazy"></a>
+<a id="t-14" href="#photo-14" aria-label="View photo 14 larger"><img src="images/work-12.jpg" alt="Side view of long slide lanes beside a scaffold staircase" loading="lazy"></a>
+</div>
+<p style="margin:32px 0 0;font-size:18px;color:#d6d6d6">More completed jobs on our <a href="https://www.facebook.com/profile.php?id=61580853186895" style="color:#ff4d8d;font-weight:600">Facebook page</a> and <a href="https://www.instagram.com/apexaccessscaffolding" style="color:#ff4d8d;font-weight:600">Instagram</a>.</p>
 </div>
 </section>
+
+<!-- PHOTO POP-UPS -->
+<div class="lb" id="photo-1" role="dialog" aria-label="Project photo 1 of 14"><a class="lb-bg" href="#t-1" aria-label="Close photo"></a><img src="images/work-08.jpg" alt="Front of a house with full scaffold and an Apex sign" loading="lazy"><a class="lb-btn lb-close" href="#t-1" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-14" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-2" aria-label="Next photo">&rsaquo;</a></div>
+<div class="lb" id="photo-2" role="dialog" aria-label="Project photo 2 of 14"><a class="lb-bg" href="#t-2" aria-label="Close photo"></a><img src="images/work-01.jpg" alt="Sheeted scaffold wrapped around the corner of a house during roof works" loading="lazy"><a class="lb-btn lb-close" href="#t-2" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-1" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-3" aria-label="Next photo">&rsaquo;</a></div>
+<div class="lb" id="photo-3" role="dialog" aria-label="Project photo 3 of 14"><a class="lb-bg" href="#t-3" aria-label="Close photo"></a><img src="images/work-06.jpg" alt="Scaffold across the front of a white cottage with a blue door" loading="lazy"><a class="lb-btn lb-close" href="#t-3" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-2" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-4" aria-label="Next photo">&rsaquo;</a></div>
+<div class="lb" id="photo-4" role="dialog" aria-label="Project photo 4 of 14"><a class="lb-bg" href="#t-4" aria-label="Close photo"></a><img src="images/work-05.jpg" alt="Side access scaffold with ladder and boards beside a house" loading="lazy"><a class="lb-btn lb-close" href="#t-4" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-3" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-5" aria-label="Next photo">&rsaquo;</a></div>
+<div class="lb" id="photo-5" role="dialog" aria-label="Project photo 5 of 14"><a class="lb-bg" href="#t-5" aria-label="Close photo"></a><img src="images/work-09.jpg" alt="Scaffold with corrugated roof cover sheets being fitted over a house" loading="lazy"><a class="lb-btn lb-close" href="#t-5" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-4" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-6" aria-label="Next photo">&rsaquo;</a></div>
+<div class="lb" id="photo-6" role="dialog" aria-label="Project photo 6 of 14"><a class="lb-bg" href="#t-6" aria-label="Close photo"></a><img src="images/work-03.jpg" alt="Front of a house with full scaffold, sheeting and an Apex sign" loading="lazy"><a class="lb-btn lb-close" href="#t-6" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-5" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-7" aria-label="Next photo">&rsaquo;</a></div>
+<div class="lb" id="photo-7" role="dialog" aria-label="Project photo 7 of 14"><a class="lb-bg" href="#t-7" aria-label="Close photo"></a><img src="images/work-07.jpg" alt="Distant view of a house wrapped in scaffold and roof sheeting" loading="lazy"><a class="lb-btn lb-close" href="#t-7" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-6" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-8" aria-label="Next photo">&rsaquo;</a></div>
+<div class="lb" id="photo-8" role="dialog" aria-label="Project photo 8 of 14"><a class="lb-bg" href="#t-8" aria-label="Close photo"></a><img src="images/work-10.jpg" alt="Red-brick house with scaffold and an Apex sign above the roofline" loading="lazy"><a class="lb-btn lb-close" href="#t-8" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-7" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-9" aria-label="Next photo">&rsaquo;</a></div>
+<div class="lb" id="photo-9" role="dialog" aria-label="Project photo 9 of 14"><a class="lb-bg" href="#t-9" aria-label="Close photo"></a><img src="images/work-02.jpg" alt="Rear of a house with sheeted scaffold across several lifts" loading="lazy"><a class="lb-btn lb-close" href="#t-9" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-8" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-10" aria-label="Next photo">&rsaquo;</a></div>
+<div class="lb" id="photo-10" role="dialog" aria-label="Project photo 10 of 14"><a class="lb-bg" href="#t-10" aria-label="Close photo"></a><img src="images/work-04.jpg" alt="Rear extension with sheeted scaffold rising above bi-fold doors" loading="lazy"><a class="lb-btn lb-close" href="#t-10" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-9" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-11" aria-label="Next photo">&rsaquo;</a></div>
+<div class="lb" id="photo-11" role="dialog" aria-label="Project photo 11 of 14"><a class="lb-bg" href="#t-11" aria-label="Close photo"></a><img src="images/work-11.jpg" alt="Pink and green slide lanes with scaffold stairs and handrails" loading="lazy"><a class="lb-btn lb-close" href="#t-11" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-10" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-12" aria-label="Next photo">&rsaquo;</a></div>
+<div class="lb" id="photo-12" role="dialog" aria-label="Project photo 12 of 14"><a class="lb-bg" href="#t-12" aria-label="Close photo"></a><img src="images/work-13.jpg" alt="Scaffold frame going up on open grass" loading="lazy"><a class="lb-btn lb-close" href="#t-12" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-11" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-13" aria-label="Next photo">&rsaquo;</a></div>
+<div class="lb" id="photo-13" role="dialog" aria-label="Project photo 13 of 14"><a class="lb-bg" href="#t-13" aria-label="Close photo"></a><img src="images/work-14.jpg" alt="Decked scaffold platform with a member of the team standing in front" loading="lazy"><a class="lb-btn lb-close" href="#t-13" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-12" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-14" aria-label="Next photo">&rsaquo;</a></div>
+<div class="lb" id="photo-14" role="dialog" aria-label="Project photo 14 of 14"><a class="lb-bg" href="#t-14" aria-label="Close photo"></a><img src="images/work-12.jpg" alt="Side view of long slide lanes beside a scaffold staircase" loading="lazy"><a class="lb-btn lb-close" href="#t-14" aria-label="Close photo">&times;</a><a class="lb-btn lb-prev" href="#photo-13" aria-label="Previous photo">&lsaquo;</a><a class="lb-btn lb-next" href="#photo-1" aria-label="Next photo">&rsaquo;</a></div>
 
 <!-- AREAS -->
 <section id="areas" style="padding:80px 5%;background:#e8095e;color:#0a0a0a">
@@ -224,5 +262,14 @@ html{scroll-behavior:smooth}</style>
 </footer>
 
 </div>
+<script>
+document.addEventListener('keydown',function(e){
+var m=/^#photo-(\d+)$/.exec(location.hash);if(!m)return;
+var n=+m[1],t=14;
+if(e.key==='Escape'){location.hash='t-'+n;}
+else if(e.key==='ArrowRight'){location.hash='photo-'+(n%t+1);}
+else if(e.key==='ArrowLeft'){location.hash='photo-'+((n+t-2)%t+1);}
+});
+</script>
 </body>
 </html>
